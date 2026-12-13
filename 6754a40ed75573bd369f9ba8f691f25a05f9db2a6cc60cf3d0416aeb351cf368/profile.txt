@@ -1,8 +1,8 @@
-sig: c7a79e385b8b53208ff75fbeadf905865806dafa9e9a86f9fc1eb8fafabf343bd6d788908f735288cc387a853417b75654051fabac7dba9acf79ac6a508bf10a
+sig: d6ce59457cbfa64a3948cb1fd3b82029a5ce766e6d8199853b1513563ed87d5b8f847fed955a2fa4f2c36b6ec58791d08d62f651bdc64b5ad6e57b89fa0b4a06
 nntp2: 1
 author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
 handle: philLapsley
-updated: 2026-12-13T20:09:30Z
-connection: key=4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea type=pull location=git@github.com:facetcounter/facetcounter-nntp2.git handle=facetcounter
+updated: 2026-12-13T23:33:32Z
 connection: key=2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9 type=pull location=git@github.com:facetcounter/brianKantor-nntp2.git handle=brianKantor
+connection: key=4d7695191c6e5b2e151d636bd7cef7d7278ba98920915af8dd287a24a885dbea type=pull location=git@github.com:facetcounter/facetcounter-test-nntp2.git handle=facetcounter-test
 
