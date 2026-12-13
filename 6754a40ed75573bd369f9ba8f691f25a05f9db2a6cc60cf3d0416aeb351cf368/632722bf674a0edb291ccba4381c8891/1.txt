@@ -1,0 +1,10 @@
+sig: 7c6288b3e3e2014847e48647a67d433180de95fe8713d6bd08d7238e19dc3623d664305a82d7fb2c681ab8bde5821f772a33cd6288447f88af23bd4d3c01ab03
+nntp2: 1
+author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
+id: 632722bf674a0edb291ccba4381c8891
+version: 1
+created: 2026-12-13T21:00:02Z
+type: text/markdown
+title: things
+
+go better with other thigns
