@@ -1,0 +1,10 @@
+sig: 1ef606dd978eee8a0a8f21fa6774c64b475e3e49d809d26bc578d895d0300d2fa7859d005b67cbb540acf83af95f8e42dfe941ca72b99097c43fc4c70d7bc80f
+nntp2: 1
+author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
+id: a4618f8fc05243d3a986db2cb60e3e0b
+version: 2
+created: 2026-12-16T23:44:26Z
+type: text/markdown
+title: Changed title
+
+changed text
