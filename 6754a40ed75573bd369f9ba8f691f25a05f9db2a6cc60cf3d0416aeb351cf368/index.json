@@ -1,0 +1,16 @@
+{
+  "nntp2": 1,
+  "author": "6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368",
+  "profile": "05878b65dde24b18b1181f4a16725f90f53d7d336c0935de44c0e10679ee97ba",
+  "items": {
+    "a4618f8fc05243d3a986db2cb60e3e0b": {
+      "versions": {
+        "1": "22eaf3fb6b3dd113620215943b03195faf091a83f35e09b724f58b6bd9236731"
+      },
+      "created": "2026-12-16T23:42:24Z",
+      "type": "text/markdown",
+      "title": "First post"
+    }
+  },
+  "files": []
+}
