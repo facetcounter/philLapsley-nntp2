@@ -1,0 +1,17 @@
+sig: 2a50d2fe95fdcd0d99b2d8759a59bf9d361f26314709001a219321a65bef7480b270f0600818221aa6e629e15c7a245502467c33c8c475ef52d6dd7c170fc205
+nntp2: 1
+author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
+id: 560117f44e191c6dee2ea8c148198f43
+version: 1
+created: 2026-12-18T02:24:59Z
+type: application/x-nntp2-motion
+title: how hard should we try
+option: medium
+option: a lot
+option: not at all
+voter: key=6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368 location=https://github.com/facetcounter/philLapsley-nntp2.git
+voter: key=2c004ac921ef8b8a48a32afa6db4b9df3645dc958f001472de1d04b174c1b3b9 location=https://github.com/facetcounter/brianKantor-nntp2.git
+closes: 2026-12-19T02:24:00Z
+quorum: 1
+pass: 50
+

@@ -20,6 +20,31 @@
         "6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368/632722bf674a0edb291ccba4381c8891/1"
       ]
     },
+    "560117f44e191c6dee2ea8c148198f43": {
+      "versions": {
+        "1": "2306eb9934e928b6f4c5b1d5081456cea6cb90476e54a76c2a9be4889c434f2c"
+      },
+      "created": "2026-12-18T02:24:59Z",
+      "type": "application/x-nntp2-motion",
+      "title": "how hard should we try"
+    },
+    "590047120aef98ca075b41002f1ebd90": {
+      "versions": {
+        "1": "4b826d3475f14b869582f6b4efe6d49edfec213f9f862ae14edae5b1a3270b8b"
+      },
+      "created": "2026-12-18T02:25:10Z",
+      "type": "application/x-nntp2-vote",
+      "refs": [
+        "6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368/560117f44e191c6dee2ea8c148198f43/1"
+      ]
+    },
+    "59ad7bc0f37fdf5e30108d8bc9d214e8": {
+      "versions": {
+        "1": "8ac04385320fd3c6356f17929d814128f94482a3b92d11ccd3fc5938483f8460"
+      },
+      "created": "2026-12-18T01:53:05.772Z",
+      "type": "application/x-nntp2-private"
+    },
     "632722bf674a0edb291ccba4381c8891": {
       "versions": {
         "1": "e8ac869f422215fccf055a6111c210ec2c29913208248313af243799453acc4f"
