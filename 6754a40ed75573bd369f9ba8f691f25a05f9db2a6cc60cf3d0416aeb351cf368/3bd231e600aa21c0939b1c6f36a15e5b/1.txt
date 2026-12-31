@@ -1,9 +1,9 @@
-sig: 62f5ece2e463eaf55e2a7dd688dc5902b8f764073d0af173b5c5c980de96b35c012483f2f1453bfdde2fe143fed840a67b84e9ba1eda836eefaed424caf0ab06
-nntp2: 1
+sig: ef3596788b7cc4a0f1dfd181343f425c3d6e634b606a9c59985e1463dc8e7f14c1377b9cc2572ed0e8471617c430b9399fcecb0a690f0c51abfba5db5a934101
+nntp2: 2
 author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
 id: 3bd231e600aa21c0939b1c6f36a15e5b
 version: 1
 created: 2026-12-31T22:27:29Z
 type: text/markdown
 
-![a cat](https://example.com/cat.png)
+![a cat](https://example.com/cat.png) ★
