@@ -1,0 +1,12 @@
+sig: 30c804c054f6322d816c579f6a9fee9ea1919a0dacdeb6cd5be2a002a074a1d46b3f03640a23cfb46684745fbfb093dba774c89d17a3776f4dfb13ce2d717007
+nntp2: 1
+author: 6754a40ed75573bd369f9ba8f691f25a05f9db2a6cc60cf3d0416aeb351cf368
+id: 4da04220b293bd6cbba175dab7c0dd10
+version: 1
+created: 2026-12-31T22:26:56Z
+type: text/markdown
+file: 33d4589c130bdfd908eda489e1bed3ba58ff5ab51ef21d23b69138b237a969af.jpg
+
+look at this
+
+![a colorful square](files/33d4589c130bdfd908eda489e1bed3ba58ff5ab51ef21d23b69138b237a969af.jpg)
